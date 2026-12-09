@@ -1,0 +1,24 @@
+name: Build and test Rust port
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - name: Linux system dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y build-essential pkg-config libasound2-dev libxdo-dev libx11-dev libxtst-dev libxkbcommon-dev libwayland-dev libgl1-mesa-dev libdbus-1-dev
+      - run: cargo test --all-targets
+      - run: cargo build --release
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nanoMIDIPlayer-${{ matrix.os }}
+          path: |
+            target/release/nanomidiplayer-rust
+            target/release/nanomidiplayer-rust.exe
+          if-no-files-found: error

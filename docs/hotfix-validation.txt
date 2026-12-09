@@ -1,0 +1,1 @@
+Static validation: 51 asset SHA-256 checks passed; 16 embedded file references resolved; all asset JSON files parsed; Cargo.toml, Cargo.lock and LICENSE unchanged. Rust/Cargo compilation and regression tests not run (toolchain unavailable). Windows scripts not executed.

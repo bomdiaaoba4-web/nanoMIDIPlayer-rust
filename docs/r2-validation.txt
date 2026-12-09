@@ -1,0 +1,1 @@
+Static validation passed: 51 asset hashes match the previous hotfix; MIDI engine and regression fixtures unchanged; GUI body unchanged; manifest enables WGPU and Windows DX12; backend scripts and Cargo resolution/test/build sequence verified; all include paths exist. Rust compilation and GUI execution not performed (cargo/rustc unavailable).

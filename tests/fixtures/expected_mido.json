@@ -1,0 +1,78 @@
+{
+  "drums_sustain.mid": {
+    "duration": 1.25,
+    "events": [
+      {
+        "seconds": 0,
+        "bytes": [
+          176,
+          64,
+          127
+        ]
+      },
+      {
+        "seconds": 0,
+        "bytes": [
+          144,
+          35,
+          127
+        ]
+      },
+      {
+        "seconds": 0.5,
+        "bytes": [
+          128,
+          35,
+          0
+        ]
+      },
+      {
+        "seconds": 1.0,
+        "bytes": [
+          176,
+          64,
+          0
+        ]
+      }
+    ],
+    "sha256": "48d2034addc4ea1fa657a45d9b01175a65c9ef8fcba33cb118d6c94a858a7577"
+  },
+  "tempo_multitrack.mid": {
+    "duration": 1.5,
+    "events": [
+      {
+        "seconds": 0,
+        "bytes": [
+          144,
+          60,
+          90
+        ]
+      },
+      {
+        "seconds": 0.5,
+        "bytes": [
+          128,
+          60,
+          0
+        ]
+      },
+      {
+        "seconds": 1.0,
+        "bytes": [
+          144,
+          64,
+          100
+        ]
+      },
+      {
+        "seconds": 1.5,
+        "bytes": [
+          144,
+          64,
+          0
+        ]
+      }
+    ],
+    "sha256": "39bd85384f5c0ec021c03cde831ddb7a7f252e441ba2165efa969d13f6395416"
+  }
+}

@@ -1,0 +1,1 @@
+Upstream egui-directx11 0.6.0 (MIT OR Apache-2.0). Shader bytecode rebuilt from the upstream HLSL using vs_4_0 and ps_4_0 for Direct3D feature level 10.0 and above. No driver or OS modifications.
